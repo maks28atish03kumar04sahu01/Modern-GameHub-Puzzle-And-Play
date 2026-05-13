@@ -1,0 +1,106 @@
+Create a complete premium Sudoku game for my React project.
+
+Files:
+1. `GameHub/src/States/SudokuState.jsx`
+2. `GameHub/src/Components/Pages/Sudoku.jsx`
+
+Tech:
+- React JavaScript only
+- Tailwind CSS
+- Framer Motion / motion
+- Fully responsive
+- Production-ready
+- Modern premium UI
+
+Game requirements:
+- Create a real 9x9 Sudoku game
+- Include 6 difficulty levels:
+  - Very Easy
+  - Easy
+  - Medium
+  - Hard
+  - Very Hard
+  - Insane
+- Difficulty must control how many cells are removed and puzzle complexity
+
+Sudoku rules:
+- Numbers 1–9 only
+- Each row must contain 1–9 exactly once
+- Each column must contain 1–9 exactly once
+- Each 3x3 box must contain 1–9 exactly once
+- Fixed clue cells cannot be edited
+- Highlight invalid/conflicting cells
+
+SudokuState.jsx responsibilities:
+- Generate solved Sudoku board
+- Create puzzle from solved board
+- Difficulty-based cell removal
+- Validation logic
+- Conflict detection
+- Selected cell state
+- Input handling
+- Win detection
+- Reset/restart/new game
+- Protect fixed cells
+- Ensure puzzle remains solvable
+- Prefer unique-solution generation
+
+Expose actions like:
+- selectCell(row,col)
+- inputNumber(num)
+- clearCell()
+- setDifficulty(level)
+- newGame()
+- resetGame()
+- restartGame()
+- checkWin()
+
+Sudoku.jsx responsibilities:
+- UI only
+- Render board
+- Render keypad 1–9 below board
+- Render controls/buttons
+- Render difficulty selector
+- Render animations
+- Responsive layout
+
+Input requirements:
+- Use clickable/touch keypad for all devices
+- Allow only 1–9 input
+- Include Clear/Delete button
+- Highlight selected cell
+
+UI requirements:
+- Elegant minimal premium design
+- Smooth animations using Framer Motion
+- Responsive on mobile/tablet/desktop
+- Beautiful board styling
+- Animated cell selection
+- Invalid cell animation
+- Win celebration overlay
+- Animated buttons
+- Smooth board transitions
+
+Do NOT show Sudoku rules/explanations inside the UI.
+
+Win condition:
+- All cells filled correctly
+- All Sudoku constraints satisfied
+
+No major loss condition required.
+
+Important:
+- Keep logic inside SudokuState.jsx
+- Keep UI inside Sudoku.jsx
+- Avoid unnecessary comments
+- Avoid extra explanation text
+- Return concise but complete code
+- Keep response size optimized to avoid token overflow
+- Do not generate excessive repeated Tailwind classes
+- Use reusable helper functions where possible
+
+Output format:
+1. Short Sudoku explanation
+2. Full SudokuState.jsx code
+3. Full Sudoku.jsx code
+4. Very short integration notes
